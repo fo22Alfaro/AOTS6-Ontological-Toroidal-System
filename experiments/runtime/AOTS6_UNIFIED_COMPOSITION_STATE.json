@@ -2,7 +2,7 @@
   "composition": {
     "changed": true,
     "det": "26.3",
-    "evidence_sha256": "e9f0db875e9160427f20299e61c902e799260428167b5c0edf2ce103e83f888e",
+    "evidence_sha256": "57c1a75ae901796296bac900b3f73b99ef3b7bcfd7f99c9a3ceb03997fef1fa8",
     "order": [
       7,
       19,
@@ -17,14 +17,14 @@
       "unique_bipartitions": 31,
       "unordered_pairs": 630
     },
-    "state0_sha256": "72426509fb22ec20b4aaa878848f8387fd231f47b21a0530b0073b8534bfcef5",
-    "state1_sha256": "4c82e52b92ec2d0c93d04ff56074adc7cc024874388e20f79e55aad294523294",
+    "state0_sha256": "2b8a8a8b08b62b81298614020473fa9ae89575e0f028ab57ef2b3869909e2734",
+    "state1_sha256": "aca23b4dd4c778b27113a1434ba29312af985a716119ada14ea3bd72c2dab71c",
     "t6": "t6"
   },
   "composition_principle": "The execution state and quantum state are recorded as one composed AOTS6 system state.",
-  "composition_sha256": "1e8c6050edf6ccac76cbedf00245c11781db444dde738fb65de58dd0875bfaa7",
+  "composition_sha256": "cbcfcd3625ac6344060a6b00aef4fbc7900453c7214b2951258b59fe8f980f32",
   "execution_source": "GitHub Actions runner",
-  "execution_utc": "2026-12-23T23:07:07.362969+00:00",
+  "execution_utc": "2026-12-24T06:16:07.761067+00:00",
   "integrity_principle": "The register records the state produced by the execution itself and preserves its cryptographic trace.",
   "protocol": "AOTS6-AUTOPROMPTEO-REALTIME-UNIFIED/v3",
   "state": "COMPOSED"
